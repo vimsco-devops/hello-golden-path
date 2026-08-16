@@ -1,0 +1,20 @@
+# service-template/.github/workflows/ci.yml
+#
+# Thin caller — the only CI file a service team should need to think about.
+# All real logic lives in platform-org's reusable-ci.yml.
+#
+# NOTE: pinned to @main for now while we're standing this up. Once this is
+# proven out we'll cut a v1 tag on platform-org and pin here to @v1 instead —
+# see the "reusable workflow versioning" trade-off in the architecture doc.
+
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  ci:
+    uses: vimsco-devops/platform-org/.github/workflows/reusable-ci.yml@main

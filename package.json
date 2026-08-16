@@ -1,0 +1,22 @@
+{
+  "name": "service-template",
+  "version": "0.1.0",
+  "description": "Golden path reference service — scaffolded from the org's service-template. Replace this description and the routes in src/ with your own service.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "lint": "eslint src test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0",
+    "supertest": "^7.0.0"
+  }
+}
