@@ -9,7 +9,8 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 COPY src ./src
 
-FROM node:20.17.0-bookworm-slim
+#FROM node:20.17.0-bookworm-slim
+FROM node:latest
 WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=build /app/node_modules ./node_modules
