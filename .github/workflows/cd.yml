@@ -12,4 +12,8 @@ jobs:
     uses: vimsco-devops/platform-org/.github/workflows/reusable-cd.yml@main
     with:
       environment: dev
+      acr-name: goldenpathacr
+      image-name: hello-golden-path
+      container-app-name: ca-hello-golden-path-dev
+      resource-group: rg-goldenpath-dev
 
